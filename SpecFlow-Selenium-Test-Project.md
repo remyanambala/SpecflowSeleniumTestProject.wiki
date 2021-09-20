@@ -1,5 +1,3 @@
-# **SpecFlow Selenium Test Project**
-
 This Repository contains manual test cases and automated test scripts for testing below web applications:
 
 *	http://computer-database.gatling.io/computers                                 
